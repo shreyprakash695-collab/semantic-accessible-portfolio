@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- Primary SEO Metadata -->
+  <title>Alex Rivera | Software Engineer &amp; Accessibility Specialist</title>
+  <meta name="description" content="Portfolio of Alex Rivera — Software Engineer specializing in semantic HTML5 web architecture, WCAG 2.2 AA/AAA accessibility compliance, and scalable systems.">
+  <meta name="keywords" content="Alex Rivera, Software Engineer, Web Accessibility, WCAG 2.2, Semantic HTML5, ARIA, TypeScript, Section 508, Frontend Developer">
+  <meta name="author" content="Alex Rivera">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://alexrivera.dev/index.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Open Graph / Social Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Alex Rivera Engineering Portfolio">
+  <meta property="og:url" content="https://alexrivera.dev/index.html">
+  <meta property="og:title" content="Alex Rivera | Software Engineer &amp; Accessibility Specialist">
+  <meta property="og:description" content="Explore accessible web apps, semantic HTML5 architecture, and scalable software systems built by Alex Rivera.">
+  <meta property="og:image" content="https://alexrivera.dev/assets/images/project-voting.svg">
+  <meta property="og:image:alt" content="Visual overview of Alex Rivera's accessible software engineering projects">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Alex Rivera | Software Engineer &amp; Accessibility Specialist">
+  <meta name="twitter:description" content="Accessible, high-performance web systems adhering strictly to WCAG 2.2 AA/AAA guidelines.">
+  <meta name="twitter:image" content="https://alexrivera.dev/assets/images/project-voting.svg">
+
+  <!-- Structured Data: JSON-LD for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://alexrivera.dev/#website",
+        "url": "https://alexrivera.dev/",
+        "name": "Alex Rivera Portfolio",
+        "description": "Personal engineering portfolio of Alex Rivera",
+        "publisher": {
+          "@id": "https://alexrivera.dev/#person"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://alexrivera.dev/#person",
+        "name": "Alex Rivera",
+        "jobTitle": "Software Engineer & Accessibility Specialist",
+        "url": "https://alexrivera.dev",
+        "knowsAbout": [
+          "Semantic HTML5",
+          "Web Accessibility (WCAG 2.2 AA/AAA)",
+          "ARIA Guidelines",
+          "TypeScript",
+          "Node.js",
+          "Web Performance Optimization"
+        ],
+        "sameAs": [
+          "https://github.com",
+          "https://linkedin.com"
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- WCAG 2.4.1: Skip to main content link for keyboard and screen-reader navigation -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Landmark: Banner Header -->
+  <header class="site-header" role="banner">
+    <div class="container header-layout">
+      <a href="index.html" class="brand-logo" aria-label="Alex Rivera Portfolio Homepage">
+        <span class="logo-tag" aria-hidden="true">&lt;AR /&gt;</span>
+        <span>Alex Rivera</span>
+      </a>
+
+      <!-- Landmark: Primary Navigation -->
+      <nav class="primary-nav" aria-label="Main Navigation">
+        <ul role="list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="accessibility.html">Accessibility</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Landmark: Main Content -->
+  <main id="main-content" tabindex="-1">
+    <div class="container">
+      
+      <!-- Section: Hero Introduction -->
+      <section class="hero-section" aria-labelledby="hero-heading">
+        <div class="hero-text">
+          <span class="badge">Open to Engineering Opportunities</span>
+          <h1 id="hero-heading">Building Inclusive, High-Performance Web Architectures</h1>
+          <p class="lead">
+            Hi, I'm <strong>Alex Rivera</strong>. I engineer enterprise-grade web platforms adhering strictly to semantic HTML5 standards, WCAG 2.2 accessibility criteria, and modern distributed systems engineering.
+          </p>
+          <p>
+            Specialized in crafting digital experiences that are fully usable by all people regardless of ability, device, or assistive technology setup.
+          </p>
+          <div class="btn-group">
+            <a href="projects.html" class="btn btn-primary">Explore Projects</a>
+            <a href="contact.html" class="btn btn-secondary">Get In Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure>
+            <img src="assets/images/avatar.svg" 
+                 alt="Illustrated portrait of Alex Rivera wearing glasses" 
+                 width="200" 
+                 height="200"
+                 loading="eager">
+            <figcaption>Alex Rivera &bull; Accessibility &amp; Systems Engineer</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Section: Engineering Philosophy -->
+      <section class="page-intro" aria-labelledby="philosophy-heading">
+        <h2 id="philosophy-heading">Core Engineering Principles</h2>
+        <p class="lead">
+          Web accessibility is not an afterthought or an overlay widget; it is the fundamental bedrock of resilient software engineering.
+        </p>
+        <p>
+          By leveraging native HTML5 elements (<code style="color: var(--primary);">&lt;main&gt;</code>, <code style="color: var(--primary);">&lt;article&gt;</code>, <code style="color: var(--primary);">&lt;fieldset&gt;</code>, <code style="color: var(--primary);">&lt;figure&gt;</code>), every interface naturally exposes complete accessibility trees to screen readers, braille displays, and switch control devices without requiring bloated polyfills.
+        </p>
+      </section>
+
+      <!-- Section: Featured Projects Showcase -->
+      <section aria-labelledby="featured-projects-heading" style="margin-bottom: 4rem;">
+        <div class="section-intro">
+          <h2 id="featured-projects-heading">Featured Projects</h2>
+          <p>Highlighting case studies engineered for cryptographic security, performance, and WCAG AA/AAA compliance.</p>
+        </div>
+
+        <div class="cards-grid">
+          
+          <!-- Case Study 1 -->
+          <article class="project-card" aria-labelledby="project-1-title">
+            <figure>
+              <img src="assets/images/project-voting.svg" 
+                   alt="Mockup of secure election dashboard displaying cryptographic tally integrity logs" 
+                   width="600" 
+                   height="340" 
+                   loading="lazy">
+              <figcaption>Secure Online Voting System &mdash; Architecture Overview</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3 id="project-1-title">Secure Online Voting System</h3>
+              <p>
+                A role-based, auditable web application designed for institutional balloting with strict data isolation, zero-knowledge verification proofs, and real-time cryptographic tallying.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used" role="list">
+                <li>Node.js</li>
+                <li>PostgreSQL</li>
+                <li>Cryptographic Hashing</li>
+                <li>WCAG 2.2 AA</li>
+              </ul>
+              <div class="card-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="View source code for Secure Online Voting System (opens in a new tab)">Source Code <span class="sr-only">(opens in a new tab)</span></a>
+                <a href="https://demo.example.com" target="_blank" rel="noopener noreferrer" aria-label="Visit live demo of Secure Online Voting System (opens in a new tab)">Live Demo <span class="sr-only">(opens in a new tab)</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case Study 2 -->
+          <article class="project-card" aria-labelledby="project-2-title">
+            <figure>
+              <img src="assets/images/project-audit.svg" 
+                   alt="Terminal audit dashboard showing automated WCAG 2.2 rules passing at 100 percent" 
+                   width="600" 
+                   height="340" 
+                   loading="lazy">
+              <figcaption>Automated WCAG Audit Engine &mdash; CLI Test Pipeline</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3 id="project-2-title">Automated WCAG Audit Engine</h3>
+              <p>
+                A continuous integration CLI and testing engine that inspects AST structures, DOM trees, and computed color contrast ratios to guarantee zero accessibility regressions during release cycles.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used" role="list">
+                <li>TypeScript</li>
+                <li>Axe-core</li>
+                <li>Puppeteer</li>
+                <li>CI/CD Automation</li>
+              </ul>
+              <div class="card-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="View source code for Automated WCAG Audit Engine (opens in a new tab)">Source Code <span class="sr-only">(opens in a new tab)</span></a>
+                <a href="https://demo.example.com" target="_blank" rel="noopener noreferrer" aria-label="Visit live demo of Automated WCAG Audit Engine (opens in a new tab)">Live Demo <span class="sr-only">(opens in a new tab)</span></a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div style="margin-top: 2.5rem; text-align: center;">
+          <a href="projects.html" class="btn btn-secondary">Browse All Case Studies &rarr;</a>
+        </div>
+      </section>
+
+      <!-- Section with Aside: Skills & Quick Facts -->
+      <div class="content-with-aside">
+        
+        <!-- Primary content block: Skills -->
+        <section aria-labelledby="skills-heading">
+          <h2 id="skills-heading">Technical Competencies</h2>
+          <div class="skills-grid">
+            
+            <div class="skill-category">
+              <h3>Frontend &amp; A11y</h3>
+              <ul role="list">
+                <li>Semantic HTML5 &amp; WAI-ARIA</li>
+                <li>WCAG 2.2 (Level A, AA, AAA)</li>
+                <li>Keyboard Traversal Architecture</li>
+                <li>Modern Responsive CSS / Tokens</li>
+                <li>TypeScript &amp; React Ecosystem</li>
+              </ul>
+            </div>
+
+            <div class="skill-category">
+              <h3>Backend &amp; Cloud</h3>
+              <ul role="list">
+                <li>Node.js &amp; Python Services</li>
+                <li>PostgreSQL &amp; Redis Caching</li>
+                <li>REST &amp; GraphQL API Design</li>
+                <li>Docker Containerization</li>
+                <li>CI/CD Pipeline Security</li>
+              </ul>
+            </div>
+
+            <div class="skill-category">
+              <h3>Testing &amp; Auditing</h3>
+              <ul role="list">
+                <li>Lighthouse CI &amp; Axe-core</li>
+                <li>Screen Readers (NVDA, JAWS, VoiceOver)</li>
+                <li>Jest &amp; Playwright E2E</li>
+                <li>Section 508 VPAT Compliance</li>
+                <li>Performance Profiling (CWV)</li>
+              </ul>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- Aside Landmark: Quick Facts & Certifications -->
+        <aside aria-labelledby="aside-heading" role="complementary">
+          <h2 id="aside-heading">Highlights &amp; Stats</h2>
+          
+          <div class="aside-stat">
+            <strong>100 / 100</strong>
+            <span>Lighthouse Accessibility &amp; SEO score targets</span>
+          </div>
+
+          <div class="aside-stat">
+            <strong>IAAP CPACC</strong>
+            <span>Certified Professional in Accessibility Core Competencies</span>
+          </div>
+
+          <div class="aside-stat">
+            <strong>5+ Years</strong>
+            <span>Building scalable, enterprise-grade web applications</span>
+          </div>
+
+          <div class="aside-stat">
+            <strong>Zero</strong>
+            <span>Accessibility regressions in production pipelines</span>
+          </div>
+
+          <div style="margin-top: 1.5rem;">
+            <a href="contact.html" class="btn btn-primary" style="width: 100%;">Schedule a Consultation</a>
+          </div>
+        </aside>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Landmark: Contentinfo Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-layout">
+      <div>
+        <p>&copy; <time datetime="2026">2026</time> Alex Rivera. Engineered with semantic HTML5 &amp; WCAG 2.2 compliance.</p>
+        <address>
+          <span>Email: <a href="mailto:alex.rivera@example.dev">alex.rivera@example.dev</a></span> &bull; 
+          <span>Location: San Francisco, CA (Remote Worldwide)</span>
+        </address>
+      </div>
+
+      <nav aria-label="Social and External Profiles">
+        <ul class="social-links" role="list">
+          <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub <span class="sr-only">(opens in a new tab)</span></a></li>
+          <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn <span class="sr-only">(opens in a new tab)</span></a></li>
+          <li><a href="accessibility.html">Accessibility Statement</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

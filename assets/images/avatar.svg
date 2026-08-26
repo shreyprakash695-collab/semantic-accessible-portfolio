@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="avatar-title">
+  <title id="avatar-title">Portrait Illustration of Alex Rivera</title>
+  <defs>
+    <linearGradient id="avatar-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  
+  <rect width="240" height="240" rx="120" fill="url(#avatar-bg)" stroke="#38bdf8" stroke-width="3"/>
+  
+  <!-- Silhouette / Stylized Avatar -->
+  <!-- Shoulders -->
+  <path d="M 50 220 C 50 170 80 160 120 160 C 160 160 190 170 190 220 Z" fill="url(#accent-grad)"/>
+  <!-- Head -->
+  <circle cx="120" cy="110" r="42" fill="#fed7aa"/>
+  <!-- Hair -->
+  <path d="M 78 110 C 78 70 95 62 120 62 C 145 62 162 70 162 110 C 150 90 140 85 120 85 C 98 85 90 92 78 110 Z" fill="#1e293b"/>
+  <!-- Glasses -->
+  <rect x="94" y="100" width="22" height="15" rx="3" fill="none" stroke="#0f172a" stroke-width="2.5"/>
+  <rect x="124" y="100" width="22" height="15" rx="3" fill="none" stroke="#0f172a" stroke-width="2.5"/>
+  <line x1="116" y1="106" x2="124" y2="106" stroke="#0f172a" stroke-width="2.5"/>
+  <!-- Smile -->
+  <path d="M 112 130 Q 120 138 128 130" fill="none" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- Primary SEO Metadata -->
+  <title>Projects &amp; Case Studies | Alex Rivera</title>
+  <meta name="description" content="Explore recent software engineering projects, accessible web applications, and scalable systems built by Alex Rivera.">
+  <meta name="keywords" content="Alex Rivera Projects, WCAG Audit Engine, Secure Voting Web App, Accessible Data Visualizer, Frontend Case Studies">
+  <meta name="author" content="Alex Rivera">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://alexrivera.dev/projects.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Open Graph / Social Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Alex Rivera Engineering Portfolio">
+  <meta property="og:url" content="https://alexrivera.dev/projects.html">
+  <meta property="og:title" content="Projects &amp; Case Studies | Alex Rivera">
+  <meta property="og:description" content="A curated collection of accessible, high-performance web systems and developer tools.">
+  <meta property="og:image" content="https://alexrivera.dev/assets/images/project-voting.svg">
+  <meta property="og:image:alt" content="Mockup preview of Alex Rivera engineering case studies">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Projects &amp; Case Studies | Alex Rivera">
+  <meta name="twitter:description" content="Software engineering case studies built for accessibility, performance, and reliability.">
+  <meta name="twitter:image" content="https://alexrivera.dev/assets/images/project-voting.svg">
+
+  <!-- Structured Data: JSON-LD for Projects Page -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Projects & Case Studies by Alex Rivera",
+    "description": "A curated collection of accessible web applications and developer tools.",
+    "url": "https://alexrivera.dev/projects.html",
+    "mainEntity": {
+      "@type": "ItemList",
+      "itemListElement": [
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Secure Online Voting System",
+          "programmingLanguage": ["Node.js", "PostgreSQL", "JavaScript"],
+          "description": "Role-based auditable balloting platform with cryptographic integrity."
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Automated WCAG Audit Engine",
+          "programmingLanguage": ["TypeScript", "Puppeteer", "Axe-core"],
+          "description": "CLI tool preventing accessibility regressions during CI/CD builds."
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Accessible Real-Time Data Visualizer",
+          "programmingLanguage": ["TypeScript", "SVG", "WebSockets"],
+          "description": "Sonified and high-contrast telemetry charts with tabular screen-reader alternates."
+        }
+      ]
+    }
+  }
+  </script>
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- WCAG 2.4.1: Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Landmark: Banner Header -->
+  <header class="site-header" role="banner">
+    <div class="container header-layout">
+      <a href="index.html" class="brand-logo" aria-label="Alex Rivera Portfolio Homepage">
+        <span class="logo-tag" aria-hidden="true">&lt;AR /&gt;</span>
+        <span>Alex Rivera</span>
+      </a>
+
+      <!-- Landmark: Primary Navigation -->
+      <nav class="primary-nav" aria-label="Main Navigation">
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="accessibility.html">Accessibility</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Landmark: Main Content -->
+  <main id="main-content" tabindex="-1">
+    <div class="container">
+      
+      <!-- Page Introduction -->
+      <section class="page-intro" aria-labelledby="projects-page-heading">
+        <h1 id="projects-page-heading">Featured Projects &amp; Case Studies</h1>
+        <p class="lead">
+          A selection of production-tested web platforms engineered for extreme performance, strict WCAG compliance, and enterprise resilience.
+        </p>
+        <p>
+          Each project is designed with full keyboard navigation, screen-reader semantic trees, and color-independent UI states.
+        </p>
+      </section>
+
+      <!-- Accessible Filter Control -->
+      <section aria-label="Project Category Filter" class="filter-bar" role="region">
+        <span class="filter-label" id="filter-heading">Filter by Domain:</span>
+        <div role="group" aria-labelledby="filter-heading" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+          <button type="button" class="filter-btn" aria-pressed="true" data-filter="all">All Projects (4)</button>
+          <button type="button" class="filter-btn" aria-pressed="false" data-filter="a11y">Accessibility &amp; Auditing (2)</button>
+          <button type="button" class="filter-btn" aria-pressed="false" data-filter="systems">Distributed Systems (2)</button>
+        </div>
+      </section>
+
+      <!-- Live region to announce filter count changes to screen readers -->
+      <div id="filter-announcer" class="sr-only" role="status" aria-live="polite">Showing all 4 projects.</div>
+
+      <!-- Projects Grid -->
+      <section class="project-list" aria-label="Project Case Studies">
+        <div class="cards-grid">
+          
+          <!-- Project 1 -->
+          <article class="project-card" data-category="systems" aria-labelledby="project-1-title">
+            <figure>
+              <img src="assets/images/project-voting.svg" 
+                   alt="Dashboard interface of an online election system displaying voter verification logs" 
+                   width="600" 
+                   height="340" 
+                   loading="lazy">
+              <figcaption>Secure Online Voting Platform &mdash; Election Audit View</figcaption>
+            </figure>
+            <div class="card-body">
+              <h2 id="project-1-title">Secure Online Voting System</h2>
+              <p>
+                A role-based, auditable web application designed for institutional balloting with strict tenant data isolation, encrypted balloting records, and real-time tallying algorithms.
+              </p>
+              <p style="font-size: 0.95rem; color: var(--text-muted);">
+                <strong>A11y Highlights:</strong> WCAG 2.2 Level AA compliance, automated high-contrast voter interface, high zoom tolerance (up to 400%), and zero time-out pressure for motor-impaired voters.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used" role="list">
+                <li>Node.js</li>
+                <li>PostgreSQL</li>
+                <li>Cryptographic Hashing</li>
+                <li>WCAG 2.2 AA</li>
+                <li>Docker</li>
+              </ul>
+              <div class="card-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="View source code for Secure Online Voting System (opens in a new tab)">Source Code <span class="sr-only">(opens in a new tab)</span></a>
+                <a href="https://demo.example.com" target="_blank" rel="noopener noreferrer" aria-label="Visit live demo of Secure Online Voting System (opens in a new tab)">Live Demo <span class="sr-only">(opens in a new tab)</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" data-category="a11y" aria-labelledby="project-2-title">
+            <figure>
+              <img src="assets/images/project-audit.svg" 
+                   alt="Code inspection tool highlighting automated ARIA role validations on a web layout" 
+                   width="600" 
+                   height="340" 
+                   loading="lazy">
+              <figcaption>Automated WCAG Audit Engine &mdash; CI Pipeline Integration</figcaption>
+            </figure>
+            <div class="card-body">
+              <h2 id="project-2-title">Automated WCAG Audit Engine</h2>
+              <p>
+                A CLI engine and browser testing suite that validates DOM structures against Section 508 and WCAG standards to prevent accessibility regressions during continuous integration cycles.
+              </p>
+              <p style="font-size: 0.95rem; color: var(--text-muted);">
+                <strong>A11y Highlights:</strong> AST static analysis for missing landmark roles, orphan form inputs, invalid ARIA references, and insufficient color contrast ratios before PR merging.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used" role="list">
+                <li>TypeScript</li>
+                <li>Axe-core</li>
+                <li>Puppeteer</li>
+                <li>CI/CD Integration</li>
+                <li>AST Parsing</li>
+              </ul>
+              <div class="card-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="View source code for Automated WCAG Audit Engine (opens in a new tab)">Source Code <span class="sr-only">(opens in a new tab)</span></a>
+                <a href="https://demo.example.com" target="_blank" rel="noopener noreferrer" aria-label="Visit live demo of Automated WCAG Audit Engine (opens in a new tab)">Live Demo <span class="sr-only">(opens in a new tab)</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card" data-category="a11y" aria-labelledby="project-3-title">
+            <figure>
+              <img src="assets/images/project-visualizer.svg" 
+                   alt="Telemetry dashboard featuring high contrast charts, sonified audio data, and screen-reader accessible data tables" 
+                   width="600" 
+                   height="340" 
+                   loading="lazy">
+              <figcaption>Telemetry Analytics Platform &mdash; Multimodal Data Interface</figcaption>
+            </figure>
+            <div class="card-body">
+              <h2 id="project-3-title">Accessible Real-Time Data Visualizer</h2>
+              <p>
+                A high-throughput telemetry charting library built from scratch using pure SVG and accessible semantic data tables, featuring live-updating screen-reader announcements.
+              </p>
+              <p style="font-size: 0.95rem; color: var(--text-muted);">
+                <strong>A11y Highlights:</strong> Patterned fills for color-blind users, dynamic <code style="color: var(--primary);">aria-live="polite"</code> stream updates, and full keyboard data cell navigation.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used" role="list">
+                <li>TypeScript</li>
+                <li>Scalable Vector Graphics (SVG)</li>
+                <li>Web Audio API</li>
+                <li>ARIA Live Regions</li>
+              </ul>
+              <div class="card-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="View source code for Accessible Real-Time Data Visualizer (opens in a new tab)">Source Code <span class="sr-only">(opens in a new tab)</span></a>
+                <a href="https://demo.example.com" target="_blank" rel="noopener noreferrer" aria-label="Visit live demo of Accessible Real-Time Data Visualizer (opens in a new tab)">Live Demo <span class="sr-only">(opens in a new tab)</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card" data-category="systems" aria-labelledby="project-4-title">
+            <figure>
+              <img src="assets/images/project-voting.svg" 
+                   alt="Patient portal interface highlighting privacy encryption locks and accessible medical charts" 
+                   width="600" 
+                   height="340" 
+                   loading="lazy">
+              <figcaption>Patient Record Portal &mdash; Encrypted Records View</figcaption>
+            </figure>
+            <div class="card-body">
+              <h2 id="project-4-title">Decentralized Healthcare Record Portal</h2>
+              <p>
+                HIPAA-compliant, patient-centered electronic health record repository with end-to-end client-side encryption, granular role delegation, and simplified patient interfaces.
+              </p>
+              <p style="font-size: 0.95rem; color: var(--text-muted);">
+                <strong>A11y Highlights:</strong> Tested with screen readers (NVDA, JAWS, VoiceOver), simple plain-language cognitive mode, and zero flashing elements (WCAG 2.3.1).
+              </p>
+              <ul class="tag-list" aria-label="Technologies used" role="list">
+                <li>React</li>
+                <li>Node.js</li>
+                <li>Web Cryptography API</li>
+                <li>WCAG 2.2 AAA</li>
+              </ul>
+              <div class="card-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="View source code for Decentralized Healthcare Portal (opens in a new tab)">Source Code <span class="sr-only">(opens in a new tab)</span></a>
+                <a href="https://demo.example.com" target="_blank" rel="noopener noreferrer" aria-label="Visit live demo of Decentralized Healthcare Portal (opens in a new tab)">Live Demo <span class="sr-only">(opens in a new tab)</span></a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Aside section: Open Source Contributions -->
+      <section style="margin-top: 4rem;">
+        <aside aria-labelledby="oss-heading" role="complementary">
+          <h2 id="oss-heading">Open Source Contributions &amp; Auditing</h2>
+          <p>
+            I actively contribute to the web platform accessibility ecosystem, submitting upstream PRs to axe-core, W3C ARIA Authoring Practices Guide (APG), and popular UI component libraries.
+          </p>
+          <div class="btn-group">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              View GitHub Profile <span class="sr-only">(opens in a new tab)</span>
+            </a>
+            <a href="contact.html" class="btn btn-primary">Request an Accessibility Audit</a>
+          </div>
+        </aside>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Landmark: Contentinfo Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-layout">
+      <div>
+        <p>&copy; <time datetime="2026">2026</time> Alex Rivera. All rights reserved.</p>
+        <address>
+          <span>Email: <a href="mailto:alex.rivera@example.dev">alex.rivera@example.dev</a></span> &bull; 
+          <span>Location: San Francisco, CA (Remote Worldwide)</span>
+        </address>
+      </div>
+
+      <nav aria-label="Social and External Profiles">
+        <ul class="social-links" role="list">
+          <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub <span class="sr-only">(opens in a new tab)</span></a></li>
+          <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn <span class="sr-only">(opens in a new tab)</span></a></li>
+          <li><a href="accessibility.html">Accessibility Statement</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Project filtering script -->
+  <script src="js/app.js"></script>
+</body>
+</html>
